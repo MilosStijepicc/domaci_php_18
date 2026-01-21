@@ -1,0 +1,26 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background-color: #f0f0f0;
+}
+
+.product {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	align-items: flex-start;
+	width: 350px;
+	height: 350px;
+	border: 1px solid darkblue;
+	padding: 20px;
+	box-sizing: border-box;
+	background-color: white;
+	padding: 100px;
+}

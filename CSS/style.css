@@ -1,0 +1,53 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+nav {
+	width: 100%;
+	height: 40px;
+	background-color: rgb(46, 38, 38);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	text-align: center;
+	display: flex;
+	align-items: center;
+}
+
+.search-bar {
+	text-align: center;
+}
+
+.products {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+}
+
+.product {
+	border: 1px solid black;
+	border-radius: 5px;
+	background-color: lightgray;
+	margin: 10px;
+	width: calc(33.333% - 20px);
+	box-sizing: border-box;
+	text-align: start;
+	padding-bottom: 5px;
+}
+
+.closer-look {
+	cursor: pointer;
+	margin-top: 15px;
+	text-decoration: none;
+	color: rgb(155, 27, 27);
+	background-color: white;
+	padding: 1px;
+	border-radius: 5px;
+}
