@@ -22,9 +22,7 @@
 
 ?>
 
-<!DOCTYPE html>
-
-<html lang="en">
+<html>
 
     <head>
         <meta charset="UTF-8">
@@ -53,7 +51,11 @@
 
             <?php if(isset($_SESSION['ulogovan'])): ?>
 
-                <a href="#"> Dodaj u korpu </a>
+                <form method="POST" action="korpa.php">
+                    <input type="number" name="kolicina" placeholder="Unesite kolicinu proizvoda">
+                    <input type="hidden" name="id_proizvoda" value="<?= $proizvod['id'] ?>">
+                    <button> Dodaj u korpu </button>
+                </form>
 
             <?php else: ?>
 

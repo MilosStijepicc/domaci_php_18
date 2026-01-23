@@ -24,6 +24,7 @@
             session_start();
         }
             $_SESSION['ulogovan'] = true;
+            $_SESSION['user_id'] = $korisnik['id'];
             if (!isset($_SESSION['broj_logovanja'])) {
                 $_SESSION['broj_logovanja'] = 1;
             } else {

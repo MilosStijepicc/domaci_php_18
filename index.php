@@ -29,9 +29,10 @@
             <a href="index.php">Glavna</a>
             <?php if (isset($_SESSION['ulogovan'])): ?>
             <a href="Logika/prekini_sesiju.php">Logout</a>
+            <a href="moja_korpa.php"> Korpa </a>
             <?php else: ?>
                 <a href="loginovanje.php">Login</a>
-            <?php endif; ?>
+            <?php endif; ?> 
         </nav>
 
 
