@@ -32,8 +32,6 @@
     $cijena = $baza-> real_escape_string($cijena);
     $idKorisnika = $baza-> real_escape_string($idKorisnika);
     
-    $baza->query("INSERT INTO narudzbine (id_proizvoda, id_korisnika, cijena, kolicina) VALUES('$idProizvoda', '$idKorisnika', '$cijena', '$kolicina') ");
-    $ime = $baza->query("SELECT narudzbine.kolicina, narudzbine.cijena, proizvodi.ime
-    FROM narudzbine WHERE narudzbine.id_korisnika = $idKorisnika");
+    $baza->query("INSERT INTO narudzbine (id_proizvoda, id_korisnika, cijena, kolicina) VALUES($idProizvoda, $idKorisnika, $cijena, $kolicina) ");
     
 ?>
